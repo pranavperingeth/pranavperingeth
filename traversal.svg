@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340" role="img">
+<title>Pranav Peringeth — Computer Science and Engineering, NIT Calicut</title>
+<defs>
+ <radialGradient id="sky" cx=".77" cy=".45" r=".78"><stop stop-color="#342d79"/><stop offset=".6" stop-color="#14123a"/><stop offset="1" stop-color="#0e0d29"/></radialGradient>
+ <radialGradient id="halo"><stop stop-color="#ffb21c" stop-opacity=".65"/><stop offset="1" stop-color="#ffb21c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="light"><stop stop-color="#2fd4b5"/><stop offset=".5" stop-color="#eef0ff"/><stop offset="1" stop-color="#ffb21c"/></linearGradient>
+ <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b0afff" opacity=".19"/></pattern>
+ <g id="node"><circle r="11" fill="#6865cb" opacity=".32"/><circle r="4.5" fill="#c3c3ff"/></g>
+ <g id="row"><path d="M0 0h224" stroke="#9392ee" opacity=".48"/><use href="#node"/><use href="#node" x="56"/><use href="#node" x="112"/><use href="#node" x="168"/><use href="#node" x="224"/></g>
+ <g id="plane"><path d="M0 0v224M56 0v224M112 0v224M168 0v224M224 0v224" stroke="#9392ee" opacity=".46"/><use href="#row"/><use href="#row" y="56"/><use href="#row" y="112"/><use href="#row" y="168"/><use href="#row" y="224"/></g>
+ <path id="route" d="M602 174l56 -28 56 28 56 -28 56 28 56 28 56 -28 56 28 56 -28"/>
+ <g id="sun"><circle r="54" fill="url(#halo)"/><circle r="19" stroke="#ffb21c" fill="none"/><circle r="10" fill="#ffb21c"/><circle r="4" fill="#fff5cb"/></g>
+</defs>
+<style>
+ .beam{stroke-dasharray:35 466;animation:run 4s linear infinite}
+ .wave{animation:pulse 3s ease-out infinite;transform-origin:center;transform-box:fill-box}
+ @keyframes run{from{stroke-dashoffset:35}to{stroke-dashoffset:-466}}
+ @keyframes pulse{from{transform:scale(.55);opacity:1}to{transform:scale(2.3);opacity:0}}
+ @media(prefers-reduced-motion:reduce){.beam,.wave{animation:none}}
+</style>
+<rect width="1100" height="340" rx="24" fill="url(#sky)"/>
+<rect width="1100" height="340" rx="24" fill="url(#dots)"/>
+<g font-family="monospace" fill="#54e5c9" font-size="16" letter-spacing="3">
+ <circle cx="61" cy="56" r="5" fill="#2fd4b5"/><text x="80" y="62">CSE / NIT CALICUT</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="95" font-weight="700" fill="#eef0ff" letter-spacing="-5">
+ <text x="50" y="159">Pranav</text><text x="50" y="241">Peringeth<tspan fill="#ffb21c">.</tspan></text>
+</g>
+<text x="56" y="299" font-family="monospace" font-size="19" fill="#c9c7ed">C++   /   Backend   /   Machine learning</text>
+<g stroke-width="1.5"><use href="#plane" transform="matrix(1 .5 -1 .5 826 91)" opacity=".27"/><use href="#plane" transform="matrix(1 .5 -1 .5 826 62)"/></g>
+<path stroke="#9998fb" stroke-dasharray="3 5" d="M602 174v29M1050 174v29M826 286v29M826 62v29"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <use href="#route" stroke="url(#light)" stroke-width="13" opacity=".14"/>
+ <use href="#route" stroke="url(#light)" stroke-width="3.5"/>
+ <use href="#route" class="beam" stroke="white" stroke-width="5"/>
+ <circle cx="602" cy="174" r="17" stroke="#2fd4b5"/><circle cx="602" cy="174" r="9" fill="#2fd4b5"/>
+ <circle class="wave" cx="602" cy="174" r="17" stroke="#2fd4b5"/>
+ <circle class="wave" cx="1050" cy="174" r="17" stroke="#ffb21c"/>
+</g>
+<use href="#sun" x="1050" y="174"/>
+<g font-family="monospace" font-size="13" letter-spacing="2"><text x="579" y="139" fill="#54e5c9">SRC</text><text x="1035" y="139" fill="#ffd071">DST</text></g>
+</svg>
